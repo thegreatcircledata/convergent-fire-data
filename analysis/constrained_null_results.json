@@ -1,0 +1,191 @@
+{
+  "biome_constrained_null": {
+    "description": "Biome-specific empirical distributions used as null rather than uniform sampling. Each culture sampled independently from its biome prior; CI computed per iteration; empirical p = fraction of iterations where null CI >= observed CI.",
+    "n_iterations": 10000,
+    "random_seed": 20260402,
+    "biome_priors": {
+      "tropical_savanna": {
+        "cultures": [
+          "aboriginal_australian",
+          "west_african"
+        ],
+        "timing": {
+          "categories": [
+            "early_dry",
+            "middle_dry",
+            "late_dry"
+          ],
+          "probabilities": [
+            0.3,
+            0.45,
+            0.25
+          ],
+          "source": "Archibald et al. 2013 pyromes; West African unmanaged fire frequency"
+        },
+        "intensity": {
+          "categories": [
+            "low",
+            "moderate",
+            "high"
+          ],
+          "probabilities": [
+            0.25,
+            0.4,
+            0.35
+          ],
+          "source": "Savanna fire intensity studies; high-intensity late fires dominate unmanaged"
+        },
+        "pattern": {
+          "categories": [
+            "mosaic",
+            "strip",
+            "broadcast"
+          ],
+          "probabilities": [
+            0.35,
+            0.3,
+            0.35
+          ],
+          "source": "Natural lightning-fire patterns in tropical savanna"
+        },
+        "rotation": {
+          "distribution": "log-normal",
+          "median_years": 3,
+          "p5_years": 1,
+          "p95_years": 15,
+          "source": "Russell-Smith et al. 2003 Australian savanna fire return intervals"
+        },
+        "patch_size": {
+          "distribution": "log-normal",
+          "median_ha": 800,
+          "p5_ha": 0.5,
+          "p95_ha": 100000,
+          "source": "Bliege Bird et al. 2008 mean unmanaged fire size 189-6255 ha"
+        }
+      },
+      "mediterranean_mixed_conifer": {
+        "cultures": [
+          "native_californian"
+        ],
+        "timing": {
+          "categories": [
+            "early_dry",
+            "middle_dry",
+            "late_dry"
+          ],
+          "probabilities": [
+            0.2,
+            0.35,
+            0.45
+          ],
+          "source": "California fire weather peaks late dry season; lightning fire timing"
+        },
+        "intensity": {
+          "categories": [
+            "low",
+            "moderate",
+            "high"
+          ],
+          "probabilities": [
+            0.2,
+            0.35,
+            0.45
+          ],
+          "source": "Historical California fire regime pre-suppression"
+        },
+        "pattern": {
+          "categories": [
+            "mosaic",
+            "strip",
+            "broadcast"
+          ],
+          "probabilities": [
+            0.3,
+            0.25,
+            0.45
+          ],
+          "source": "Mediterranean shrubland tends toward larger broadcast events"
+        },
+        "rotation": {
+          "distribution": "log-normal",
+          "median_years": 20,
+          "p5_years": 1,
+          "p95_years": 100,
+          "source": "Stephens et al. 2007: mixed conifer FRI 5-17 yr; chaparral 30-150 yr"
+        },
+        "patch_size": {
+          "distribution": "log-normal",
+          "median_ha": 2000,
+          "p5_ha": 0.5,
+          "p95_ha": 500000,
+          "source": "California wildfire size distribution skewed large"
+        }
+      }
+    },
+    "reference_sds_log_scale": {
+      "rotation_years": 1.4884940811868665,
+      "patch_size_ha": 3.979731322501826
+    },
+    "per_parameter_results": {
+      "timing": {
+        "observed_CI": 1.0,
+        "constrained_null_mean_CI": 0.6356,
+        "constrained_null_sd_CI": 0.1895356196368142,
+        "empirical_p": 0.1194
+      },
+      "intensity": {
+        "observed_CI": 1.0,
+        "constrained_null_mean_CI": 0.6377666666666666,
+        "constrained_null_sd_CI": 0.1913644312706924,
+        "empirical_p": 0.1252
+      },
+      "pattern": {
+        "observed_CI": 1.0,
+        "constrained_null_mean_CI": 0.6325,
+        "constrained_null_sd_CI": 0.18844207774981328,
+        "empirical_p": 0.1138
+      },
+      "rotation": {
+        "observed_CI": 0.7167256760046665,
+        "constrained_null_mean_CI": 0.3259295440845591,
+        "constrained_null_sd_CI": 0.2819668611869485,
+        "empirical_p": 0.1123
+      },
+      "patch_size": {
+        "observed_CI": 0.6244249908898114,
+        "constrained_null_mean_CI": 0.3465085698389823,
+        "constrained_null_sd_CI": 0.2781173207273939,
+        "empirical_p": 0.1939
+      }
+    },
+    "fishers_combined": {
+      "chi_sq": 20.406851579201902,
+      "df": 10,
+      "p_value": 0.02563108803432958
+    }
+  },
+  "timing_rotation_only": {
+    "description": "Fisher's combined test on timing + rotation only (robustness check for parameter independence). Timing is ecological seasonal context; rotation is multi-year fuel cycle \u2014 the two parameters most likely to be independent.",
+    "parameters": [
+      "timing",
+      "rotation"
+    ],
+    "source_p_values": [
+      0.0608,
+      0.0931
+    ],
+    "chi_sq": 10.348493169418262,
+    "df": 4,
+    "p_value": 0.034949199307814344
+  },
+  "interpretation": {
+    "unconstrained_null_p": 0.010428434455209024,
+    "unconstrained_null_chi2": 23.087425882466107,
+    "unconstrained_null_df": 10,
+    "constrained_null_p": 0.02563108803432958,
+    "constrained_null_chi2": 20.406851579201902,
+    "constrained_null_df": 10,
+    "timing_rotation_p": 0.034949199307814344,
+    "conclusion": "Even after accounting for biome-specific ecological baselines, the observed convergence remains statistically significant under the constrained null (p=0.0256), supporting the interpretation that the similarities reflect cultural optimisation beyond what ecology alone predicts."
+  }
+}

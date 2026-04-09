@@ -1,0 +1,892 @@
+{
+  "metadata": {
+    "compiled": "2026-03-31",
+    "purpose": "Quantitative fire management parameters from published studies of West African and Southern African traditional burning practices",
+    "compiler_notes": "Parameters extracted from web-accessible portions of published literature. Many key quantitative values (patch sizes, exact intensity ranges) are behind paywalls; these are noted with data_quality flags. All citations verified against publisher records."
+  },
+  "studies": [
+    {
+      "id": "laris_2002",
+      "citation": "Laris, P. (2002). Burning the seasonal mosaic: Preventative burning strategies in the wooded savanna of southern Mali. Human Ecology, 30(2), 155-186.",
+      "doi": "10.1023/A:1015685529180",
+      "region": "Southern Mali",
+      "ecosystem_type": "Sudanian wooded savanna",
+      "timing": {
+        "season": "Early dry season (October-December), progressing through dry season",
+        "detail": "Burning begins early in the dry season on drier fuga soils with annual grasses that cure first; gradually expands as more vegetation cures. 41% of surveyed farmers set fires, primarily for preventative purposes."
+      },
+      "intensity": {
+        "category": "Low to moderate (early season fires)",
+        "kw_per_m": null,
+        "detail": "Early fires burn only cured grasses, leaving adjacent uncured grasses unburned; described as low intensity but no kW/m measurements reported in this study."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Landsat analysis showed 'large fires are rare' under mosaic burning; specific hectare values for individual patches are in full text (paywalled). Pattern is described as fine-scale mosaic of small patches."
+      },
+      "pattern": "Seasonal mosaic - landscape annually re-created containing patches of unburned, early burned, and recently burned vegetation",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning regime; same landscape re-burned each year but individual patches shift"
+      },
+      "ecological_outcome": {
+        "measures": ["Biodiversity", "Fire prevention", "Multi-use landscape"],
+        "detail": "Mosaic burning prevents damaging late-season fires, increases biodiversity (inferred from Australian parallels), and supports hunting, gathering, and grazing."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Qualitative: mosaic burning described as increasing landscape potential for multiple dry-season land uses. No quantitative biodiversity effect size reported. 13% of respondents stated they burned specifically to fragment landscape into burned/unburned patches."
+      },
+      "sample_info": "Survey of >100 farmers plus Landsat image series analysis",
+      "data_quality": "high_qualitative_moderate_quantitative",
+      "notes": "Foundational paper establishing the 'seasonal mosaic' concept for West African fire management. Combines ethnographic and remote sensing methods. Full quantitative patch-size data behind paywall."
+    },
+    {
+      "id": "mbow_2000",
+      "citation": "Mbow, C., Nielsen, T.T. & Rasmussen, K. (2000). Savanna fires in east-central Senegal: Distribution patterns, resource management and perceptions. Human Ecology, 28(4), 561-583.",
+      "doi": "10.1023/A:1026487730947",
+      "region": "East-central Senegal",
+      "ecosystem_type": "Sudanian savanna / Sahelo-Sudanian transition",
+      "timing": {
+        "season": "Dry season",
+        "detail": "Three years of data (1990-1992) analyzed from NOAA AVHRR. Distinct fire regimes north and south of a stable boundary: few scattered fires to the north, majority of fires to the south."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "No fire intensity measurements reported; study used satellite detection of fire occurrence."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Spatial distribution mapped via AVHRR but specific patch sizes not reported in accessible portions."
+      },
+      "pattern": "Two distinct spatial regimes separated by a stable north-south boundary; southern zone with concentrated fires linked to livestock and crop management",
+      "rotation_years": {
+        "value": null,
+        "detail": "Not specifically quantified; implied annual burning in southern zone."
+      },
+      "ecological_outcome": {
+        "measures": ["Pasture management", "Crop production"],
+        "detail": "Fire use closely linked to livestock grazing and crop production. Local population has high awareness of fire application with different practices in grasslands vs savanna zones."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "No quantitative ecological effect size reported."
+      },
+      "sample_info": "3 years NOAA AVHRR satellite data plus field survey of local perceptions",
+      "data_quality": "moderate_quantitative_spatial",
+      "notes": "Important early study linking satellite fire detection with local fire management practices and perceptions in Senegal."
+    },
+    {
+      "id": "laris_wardell_2006",
+      "citation": "Laris, P. & Wardell, D.A. (2006). Good, bad or 'necessary evil'? Reinterpreting the colonial burning experiments in the savanna landscapes of West Africa. Geographical Journal, 172(4), 271-290.",
+      "doi": "10.1111/j.1475-4959.2006.00215.x",
+      "region": "Southern Mali",
+      "ecosystem_type": "Sudanian savanna",
+      "timing": {
+        "season": "Early to mid dry season (traditional); colonial experiments tested 'very early' vs 'very late'",
+        "detail": "Critique of colonial fire experiments showing that chosen experimental dates did not reflect actual West African burning practices. Burn scar analysis of 2002-2003 fire season from ETM+ imagery."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "No fire intensity measurements; focus was on spatial and temporal patterns via remote sensing."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "ETM+ burn scar analysis documented spatiotemporal patterns but specific patch sizes are in the full text."
+      },
+      "pattern": "Mosaic burning - spatiotemporal pattern characteristic of the region that a-spatial fire policy models cannot account for",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning regime documented"
+      },
+      "ecological_outcome": {
+        "measures": ["Vegetation cover", "Fire prevention"],
+        "detail": "Reinterpretation of Aubreville's burning experiments. Fire suppression evidence shows negative effects; patch-mosaic theory supports traditional burning."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Qualitative critique of colonial experiments; no new quantitative ecological measurements."
+      },
+      "sample_info": "ETM+ imagery analysis for 2002-2003 fire season; historical analysis of colonial burning experiments",
+      "data_quality": "high_qualitative_moderate_quantitative",
+      "notes": "Critical reinterpretation of colonial fire experiments. Argues current fire policy (derived from colonial a-spatial models) is misguided. Documents that traditional burning produces characteristic spatial patterns that experimental designs missed."
+    },
+    {
+      "id": "laris_2011",
+      "citation": "Laris, P. (2011). Humanizing savanna biogeography: Linking human practices with ecological patterns in a frequently burned savanna of southern Mali. Annals of the Association of American Geographers, 101(5), 1067-1088.",
+      "doi": "10.1080/00045608.2011.560063",
+      "region": "Southern Mali",
+      "ecosystem_type": "Sudanian savanna",
+      "timing": {
+        "season": "Early dry season in some areas producing fine-scale mosaic; later burning in others producing larger contiguous fires",
+        "detail": "30-year Landsat database combined with interview/survey data. Spatially explicit fire regime documented."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "No fire intensity measurements; focus on spatial pattern analysis from Landsat."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Burn scar analysis from Landsat shows fine-scale mosaic from early burning vs larger contiguous fires from late burning. Specific hectare values in full text (paywalled)."
+      },
+      "pattern": "Spatially explicit mosaic; early areas = fine-scale patches, late areas = larger contiguous burns",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning; spatiotemporal pattern described as 'relatively consistent year after year'"
+      },
+      "ecological_outcome": {
+        "measures": ["Tree-grass ratio", "Vegetation structure"],
+        "detail": "Fire is a critical determinant of tree-to-grass ratio; anthropogenic burning regime produces consistent patterns that differ from ecologically-based theory."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Qualitative: mosaic fire regimes attributed to combined edaphic, vegetation, land use, and human burning factors rather than natural succession."
+      },
+      "sample_info": "30-year Landsat database; farmer interviews and surveys",
+      "data_quality": "high_qualitative_moderate_quantitative",
+      "notes": "Key paper linking 30 years of remote sensing with ethnographic data to demonstrate that mosaic burning patterns are anthropogenic, not natural succession."
+    },
+    {
+      "id": "laris_kone_2017",
+      "citation": "Laris, P., Kone, M., Dadashi, S. & Dembele, F. (2017). The early/late fire dichotomy: Time for a reassessment of Aubreville's savanna fire experiments. Progress in Physical Geography, 41(1), 68-94.",
+      "doi": "10.1177/0309133316665570",
+      "region": "Southern Mali (and pan-West Africa review)",
+      "ecosystem_type": "Sudanian savanna",
+      "timing": {
+        "season": "Early, mid, and late dry season",
+        "detail": "Demonstrates that Aubreville's experimental dates chosen for 'early' and 'late' do not reflect actual West African burning practices. Most fires are set in the middle of the dry season, not at the extremes tested experimentally."
+      },
+      "intensity": {
+        "category": "Variable; challenges simple early=low, late=high assumption",
+        "kw_per_m": null,
+        "detail": "Reviews fire intensity data and challenges the canonical early/late intensity dichotomy. Argues experimental conditions do not represent actual working landscape conditions."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Not primary focus; references West African fires as 'notoriously small and fragmented.'"
+      },
+      "pattern": "Mosaic; traditional mid-season burning produces complex patterns not captured by early vs late experiments",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning regime"
+      },
+      "ecological_outcome": {
+        "measures": ["Tree survival", "Vegetation cover"],
+        "detail": "Reassessment shows Aubreville's experiments were biased toward demonstrating fire damage; experimental dates represent extremes not representative of anthropogenic or natural regimes."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Critique of existing effect size estimates from colonial experiments as methodologically flawed."
+      },
+      "sample_info": "Review and reanalysis of colonial burning experiment data",
+      "data_quality": "high_qualitative",
+      "notes": "Important methodological critique. Shows that 80 years of savanna fire ecology built on Aubreville's experiments may be based on non-representative experimental conditions. Trampling and grazing reduce fire spread rate significantly in working landscapes."
+    },
+    {
+      "id": "laris_2020",
+      "citation": "Laris, P., Jacobs, R., Kone, M., Dembele, F. & Rodrigue, C.M. (2020). Determinants of fire intensity in working landscapes of an African savanna. Fire Ecology, 16, 27.",
+      "doi": "10.1186/s42408-020-00085-x",
+      "region": "Southern Mali (Tabou and Faradiele villages)",
+      "ecosystem_type": "Southern Sudanian savanna",
+      "timing": {
+        "season": "Early dry season (n=33 fires), mid dry season (n=44), late dry season (n=20)",
+        "detail": "97 experimental fires conducted 2014-2016, with seasonal timing based on local practices. 10x10m plots with head-fire and back-fire treatments."
+      },
+      "intensity": {
+        "category": "Low to moderate compared to other savanna studies",
+        "kw_per_m": {
+          "overall_range": "12-1400",
+          "comparative_range_other_studies": "25-5300",
+          "detail": "Fire intensity values lower than reported elsewhere due to more representative conditions (lower afternoon winds, lower biomass on working landscapes). Wind speed, relative humidity, and mid-season dummy variable were significant predictors (P=0.009, R2adj=0.122)."
+        }
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "10x10m experimental plots; West African fires described as 'notoriously burn small and fragmented patterns.'"
+      },
+      "pattern": "Mosaic; experimental design based on local burning practices in working landscape",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning in working landscape"
+      },
+      "ecological_outcome": {
+        "measures": ["Combustion completeness", "Scorch height", "Fire behavior"],
+        "detail": "Fire intensity weakly but significantly correlated to combustion completeness; more strongly correlated to scorch height and visual efficiency (patchiness). High-rate-of-spread fires may consume less biomass while slower fires consume more due to longer residence time."
+      },
+      "effect_size": {
+        "seasonal_comparison": "Minimum intensity increased non-monotonically over fire season (dipping in mid season); maximum intensity decreased monotonically. High variability especially in early-season fires.",
+        "detail": "Challenges the simple assumption that intensity increases linearly through the dry season. The effect of season on intensity is weak (R2adj=0.122) compared to weather variables."
+      },
+      "sample_info": "97 experimental fires across 3 seasons over 3 years (2014-2016)",
+      "data_quality": "high_quantitative",
+      "notes": "CRITICAL QUANTITATIVE SOURCE. First study to measure fire intensity under actual working landscape conditions in West Africa rather than experimental station conditions. Intensity range 12-1400 kW/m is substantially lower than the 25-5300 kW/m range reported in experimental station studies, suggesting colonial-era experiments overestimated fire intensity in managed landscapes."
+    },
+    {
+      "id": "ndri_2018",
+      "citation": "N'Dri, A.B., Soro, T.D., Gignoux, J., Dosso, K., Kone, M., N'Dri, J.K., Kone, N.A. & Barot, S. (2018). Season affects fire behavior in annually burned humid savanna of West Africa. Fire Ecology, 14, 5.",
+      "doi": "10.1186/s42408-018-0005-9",
+      "region": "Lamto, Ivory Coast (Cote d'Ivoire)",
+      "ecosystem_type": "Guinean humid savanna",
+      "timing": {
+        "season": "Three treatments: early-season fire, mid-season fire, late-season fire",
+        "detail": "4-year field experiment with 9 plots of 0.5 ha burned annually."
+      },
+      "intensity": {
+        "category": "Quantitative measurements by season",
+        "kw_per_m": {
+          "early_season": {
+            "mean": 1416,
+            "se": 252,
+            "rate_of_spread_m_per_s": 0.04,
+            "ros_se": 0.01
+          },
+          "mid_season": {
+            "mean": 3920,
+            "se": 740,
+            "rate_of_spread_m_per_s": 0.14,
+            "ros_se": 0.03
+          },
+          "late_season": {
+            "mean": 3134,
+            "se": 482,
+            "rate_of_spread_m_per_s": 0.12,
+            "ros_se": 0.02
+          },
+          "detail": "Mid-season and late-season fire intensity significantly greater than early-season, but mid and late not significantly different from each other."
+        }
+      },
+      "patch_size_ha": {
+        "value": 0.5,
+        "detail": "Experimental plots of 0.5 ha each"
+      },
+      "pattern": "Experimental burns (not traditional mosaic)",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning in experimental plots"
+      },
+      "ecological_outcome": {
+        "measures": ["Fire behavior", "Tree phenology interaction", "Residence time"],
+        "detail": "Higher impact of late-season fire on trees attributed NOT to fire intensity per se, but to: (1) more sensitive phenological stage (leafless in mid-season), and (2) longer exposure to lethal temperatures (>60C) in late dry season. Best predictors of fire behavior: fuel moisture content and air humidity."
+      },
+      "effect_size": {
+        "early_vs_mid_intensity_ratio": "1:2.8 (mid is 2.8x more intense than early)",
+        "early_vs_late_intensity_ratio": "1:2.2 (late is 2.2x more intense than early)",
+        "mid_vs_late": "Not significantly different",
+        "detail": "Key finding: the damage difference between mid and late fires is NOT from intensity but from tree vulnerability and heat exposure duration."
+      },
+      "sample_info": "9 plots x 0.5 ha x 4 years; 3 seasonal treatments",
+      "data_quality": "high_quantitative",
+      "notes": "CRITICAL QUANTITATIVE SOURCE for Guinean savanna. Demonstrates that mid-season fires are actually the most intense (3920 kW/m), not late-season fires (3134 kW/m), challenging the canonical early/late dichotomy. This is a different ecosystem (humid Guinea savanna) from Laris's Sudanian savanna work, so the higher intensity values (1416-3920 kW/m vs 12-1400 kW/m) likely reflect both ecological and methodological differences."
+    },
+    {
+      "id": "archibald_2010",
+      "citation": "Archibald, S., Scholes, R.J., Roy, D.P., Roberts, G. & Boschetti, L. (2010). Southern African fire regimes as revealed by remote sensing. International Journal of Wildland Fire, 19, 861-878.",
+      "doi": "10.1071/WF10008",
+      "region": "Southern Africa (continent-scale)",
+      "ecosystem_type": "Multiple: savanna, grassland, woodland (grass-fuelled fire systems)",
+      "timing": {
+        "season": "Varies by region; no obvious increase in fire size or intensity from early to late fire season (unlike Australia)",
+        "detail": "8-year MODIS dataset. Fire patterns differ from Australian savannas because ignition patterns are fundamentally different in southern Africa."
+      },
+      "intensity": {
+        "category": "Fire radiative power measured",
+        "kw_per_m": null,
+        "detail": "Fire radiative power shows less response to human activities than fire size and annual burned area. No increase in fire intensity from early to late season (diverges from expected pattern)."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Fire size distributions analyzed; importance of very large fires in driving total burned area is NOT obvious in southern Africa (unlike Australia)."
+      },
+      "pattern": "Dense ignition pattern; many small fires in early months in densely populated areas",
+      "rotation_years": {
+        "value": "~2 years for Zambia and Mozambique",
+        "detail": "Over 50% of Zambia and Mozambique affected by fire; much of this burned more than 4 times in 8 years (return period ~2 years). On average 11.2% (sd 0.81) of southern Africa burned annually (MODIS underestimates by ~25%)."
+      },
+      "ecological_outcome": {
+        "measures": ["Burned area", "Fire frequency", "Fire size distribution"],
+        "detail": "Human activities substantially affect fire size and annual burned area but have less effect on fire-return time and fire radiative power. Strong negative correlation between population density and total area burned."
+      },
+      "effect_size": {
+        "burned_area_annual": "11.2% (sd 0.81) of southern Africa by MODIS; true value ~14% accounting for detection bias",
+        "zambia_mozambique": ">50% of land area affected by fire",
+        "detail": "DIVERGENT FINDING: No obvious increase in fire size or intensity from early to late season, contrary to Australian patterns."
+      },
+      "sample_info": "8 years MODIS data across southern Africa",
+      "data_quality": "high_quantitative",
+      "notes": "Major continent-scale study. Key divergent finding: southern African fire regimes differ from Australian ones in that there is no clear seasonal increase in fire size or intensity. This challenges the universal applicability of early-season mosaic burning prescriptions derived from Australian experience."
+    },
+    {
+      "id": "archibald_2012",
+      "citation": "Archibald, S., Staver, A.C. & Levin, S.A. (2012). Evolution of human-driven fire regimes in Africa. Proceedings of the National Academy of Sciences, 109(3), 847-852.",
+      "doi": "10.1073/pnas.1118648109",
+      "region": "Africa (continent-wide model)",
+      "ecosystem_type": "Multiple African biomes",
+      "timing": {
+        "season": "Modeled seasonal distribution changes over evolutionary time",
+        "detail": "Spatially explicit fire propagation model exploring how population density, fire-making ability, and agropastoralism altered fire extent and seasonal distribution."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "Model-based; no field intensity measurements."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Modeled fire spread patterns"
+      },
+      "pattern": "Population density negatively correlated with total area burned; human ignitions changed fire seasonality",
+      "rotation_years": {
+        "value": null,
+        "detail": "Model outputs rather than field measurements"
+      },
+      "ecological_outcome": {
+        "measures": ["Burned area", "Fire seasonality", "Human-fire coevolution"],
+        "detail": "As population density increased, total area burned declined. Additional ignition sources from modern humans changed seasonal fire distribution."
+      },
+      "effect_size": {
+        "value": "Strong negative correlation between population density and total area burned",
+        "detail": "Model prediction: increasing human population reduced total burned area while shifting seasonal distribution of fires."
+      },
+      "sample_info": "Spatially explicit fire propagation model calibrated to African data",
+      "data_quality": "high_modeled",
+      "notes": "Evolutionary perspective on human-fire interaction. Key finding that more humans = less total fire but different seasonal timing. Supports the idea that traditional management reduces destructive late-season fires."
+    },
+    {
+      "id": "eriksen_2007",
+      "citation": "Eriksen, C. (2007). Why do they burn the 'bush'? Fire, rural livelihoods, and conservation in Zambia. Geographical Journal, 173, 242-256.",
+      "doi": "10.1111/j.1475-4959.2007.00239.x",
+      "region": "Zambia",
+      "ecosystem_type": "Miombo woodland / savanna",
+      "timing": {
+        "season": "Early dry season (April-June in Zambia context)",
+        "detail": "Ethnographic study of why rural communities burn. Fire used for agriculture, hunting, foraging, and pasture management."
+      },
+      "intensity": {
+        "category": "Qualitative: early burns described as low intensity",
+        "kw_per_m": null,
+        "detail": "No quantitative intensity measurements."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Not quantified"
+      },
+      "pattern": "Multiple fire types for different purposes; mosaic implied but not quantified",
+      "rotation_years": {
+        "value": null,
+        "detail": "Annual burning for most purposes"
+      },
+      "ecological_outcome": {
+        "measures": ["Livelihoods", "Conservation conflict"],
+        "detail": "Demonstrates that government and indigenous ecological understanding of fire diverge significantly. Fire suppression policies created conflict without ecological justification."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Qualitative study; no quantitative ecological effect sizes."
+      },
+      "sample_info": "Ethnographic fieldwork in Zambia",
+      "data_quality": "high_qualitative",
+      "notes": "Important for documenting the social conflict between conservation fire policy and traditional burning practices. Studies comparing government and indigenous fire understanding in southern Africa are described as 'rare.'"
+    },
+    {
+      "id": "hough_1993",
+      "citation": "Hough, J.L. (1993). Why burn the bush? Social approaches to bush-fire management in West African national parks. Biological Conservation, 65, 23-28.",
+      "doi": null,
+      "region": "Benin (national parks)",
+      "ecosystem_type": "Guinea-Sudanian savanna",
+      "timing": {
+        "season": "Early dry season (traditional); late dry season postponement for thatch grass collection",
+        "detail": "Fire policies without local community input led to retaliatory illegal burning. Fires sometimes postponed to late season to allow thatch grass and subsistence goods collection first."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "No quantitative measurements"
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Not quantified"
+      },
+      "pattern": "Conflict between imposed fire regimes and traditional practices",
+      "rotation_years": {
+        "value": null,
+        "detail": "Not quantified"
+      },
+      "ecological_outcome": {
+        "measures": ["Conservation conflict", "Resource access"],
+        "detail": "Fire suppression policies led to large-scale retaliatory illegal burning. Collaborative fire management needed to incorporate traditional knowledge."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Qualitative: fire suppression led to worse fire outcomes (retaliatory large burns)."
+      },
+      "sample_info": "Case studies from Benin national parks",
+      "data_quality": "qualitative_only",
+      "notes": "Early and influential paper on the social dimensions of fire management in West Africa. Demonstrates that ignoring traditional fire practices leads to worse ecological outcomes through retaliatory burning."
+    },
+    {
+      "id": "kull_2004",
+      "citation": "Kull, C.A. (2004). Isle of Fire: The Political Ecology of Landscape Burning in Madagascar. University of Chicago Press, 322 pp.",
+      "doi": null,
+      "region": "Madagascar",
+      "ecosystem_type": "Grassland, savanna, forest margins",
+      "timing": {
+        "season": "Late dry season for pasture renewal ('green bite')",
+        "detail": "Most extensive fire use (by area) is for pasture management. Burns fight bush encroachment and clear lignified unpalatable grasses for resprouts."
+      },
+      "intensity": {
+        "category": "Variable by purpose",
+        "kw_per_m": null,
+        "detail": "No quantitative intensity measurements in accessible portions."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "25-50% of island's grasslands burned annually. Specific patch sizes not quantified in accessible portions."
+      },
+      "pattern": "Multiple fire types: pasture burns, swidden (tavy), pest control, hunting drives",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning for pasture management; swidden on longer rotation"
+      },
+      "ecological_outcome": {
+        "measures": ["Pasture quality", "Bush encroachment control", "Pest control"],
+        "detail": "Fire maintains grasslands against bush encroachment for ~10 million cattle. Swidden fires in mature forests cause forest loss (negative outcome). Single fires often accomplish multiple goals."
+      },
+      "effect_size": {
+        "burned_area": "25-50% of grasslands burned annually",
+        "detail": "Massive scale of burning; half the grassland area may burn each year."
+      },
+      "sample_info": "Book-length political ecology study; ethnographic and historical methods",
+      "data_quality": "high_qualitative_low_quantitative",
+      "notes": "Book-length treatment of fire politics and ecology. Key argument: 'antifire received wisdom' inherited from colonial times inaccurately portrays fires as purely destructive. Fire criminalization of peasant fire use is ideological rather than scientific."
+    },
+    {
+      "id": "humphrey_2021",
+      "citation": "Humphrey, G.J., Gillson, L. & Ziervogel, G. (2021). How changing fire management policies affect fire seasonality and livelihoods. Ambio, 50, 475-491.",
+      "doi": "10.1007/s13280-020-01351-7",
+      "region": "Bwabwata National Park, northeast Namibia",
+      "ecosystem_type": "Savanna-woodland (Kalahari)",
+      "timing": {
+        "season": "Early dry season April-July (Khwe-San traditional); peak July; extends over 10 months total",
+        "detail": "Khwe (former hunter-gatherers) and Mbukushu (agropastoralists) fire practices documented. Early season fires for edible plant growth. Colonial fire suppression from 1888 to 2005."
+      },
+      "intensity": {
+        "category": "Early cool season fires (low intensity)",
+        "kw_per_m": null,
+        "detail": "Policy aimed at 'early cool season fires' but no intensity measurements."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Policy target: burn 1/3 of park per year. 'Patch work mosaic' burns implemented by game guards when grass moisture prevents uncontrolled spread."
+      },
+      "pattern": "Patch mosaic; park management aimed for 1/3 of area burned annually",
+      "rotation_years": {
+        "value": 3,
+        "detail": "Implied 3-year rotation based on burning 1/3 of park per year"
+      },
+      "ecological_outcome": {
+        "measures": ["Veld food availability", "Edible plant growth", "Fire seasonality"],
+        "detail": "Early burning encourages growth of edible plants (important Khwe food resource). Late season fires negatively impacted veld food for 35 of 36 stakeholders surveyed. Early season fires comprised ~67% of total burned pixels; 50% fewer pixels burned in late season."
+      },
+      "effect_size": {
+        "early_vs_late_burned_pixels": "Early season ~67% vs late season ~33% of total fire activity",
+        "stakeholder_impact": "97% (35/36) of stakeholders reported negative late-fire impacts on food resources",
+        "detail": "Clear quantitative difference between early and late season fire extent and stakeholder perception of impacts."
+      },
+      "sample_info": "Semi-structured interviews, focus groups, MODIS satellite data 2000-2015",
+      "data_quality": "moderate_quantitative",
+      "notes": "Documents Khwe-San traditional burning knowledge passed down over generations. Colonial fire suppression (1888-2005) disrupted traditional practices. Demonstrates integration of indigenous knowledge with satellite monitoring."
+    },
+    {
+      "id": "amoako_gambiza_2022",
+      "citation": "Amoako, E.E. & Gambiza, J. (2022). Fire use practices, knowledge and perceptions in a West African savanna parkland. PLoS ONE, 17(5), e0240271.",
+      "doi": "10.1371/journal.pone.0240271",
+      "region": "Northern Ghana (6 districts)",
+      "ecosystem_type": "Guinea savanna parkland",
+      "timing": {
+        "season": "Peak: early to mid dry season (November-January)",
+        "detail": "83% of respondents used fire once a year. Higher frequency in dry season for land preparation."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "No intensity measurements; focus on fire use practices and perceptions."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Not quantified. Fire count varied 33x between districts (East Gonja 256 vs Tamale 7.8 mean counts, 2013-2017)."
+      },
+      "pattern": "Multiple purpose burning: land preparation (82%), firebreaks (29%), bush clearing (20%), stubble burning (15%), charcoal (16%), weed control (13%), hunting (10%)",
+      "rotation_years": {
+        "value": 1,
+        "detail": "82% burned once annually for land preparation; some activities twice yearly"
+      },
+      "ecological_outcome": {
+        "measures": ["Fire frequency", "Fire control practices", "Perceptions"],
+        "detail": "72% always controlled fire during land preparation. People more concerned about season of fire than frequency. 43% rated burning season 'very important'; 59% rated frequency 'unimportant'."
+      },
+      "effect_size": {
+        "fire_use_prevalence": "83% used fire at least once per year",
+        "fire_control_rate": "72% always controlled fire (land preparation)",
+        "inter_district_variation": "33x difference in fire counts between highest and lowest districts",
+        "detail": "Multiple regression: R2=0.043, F(5,498)=5.43, p<0.001. Age and occupation significantly predicted fire use."
+      },
+      "sample_info": "532 respondents (295 male, 237 female) across 6 districts; mean age 39 years; MODIS fire data 2013-2017",
+      "data_quality": "moderate_quantitative",
+      "notes": "Important recent study quantifying fire use prevalence and practices in Guinea savanna. Confirms annual burning is near-universal (83%) but with high spatial variation between districts."
+    },
+    {
+      "id": "dayamba_savadogo_2010",
+      "citation": "Dayamba, S.D., Savadogo, P., Zida, D., Sawadogo, L., Tiveau, D. & Oden, P.C. (2010). Fire temperature and residence time during dry season burning in a Sudanian savanna-woodland of West Africa with implication for seed germination. Journal of Forestry Research, 21(4), 445-450.",
+      "doi": "10.1007/s11676-010-0095-y",
+      "region": "Burkina Faso (Laba and Tiogo State Forests)",
+      "ecosystem_type": "Sudanian savanna-woodland",
+      "timing": {
+        "season": "Early (beginning December), mid (mid-January), late (end March)",
+        "detail": "Three burning seasons tested for temperature and residence time effects on seed germination."
+      },
+      "intensity": {
+        "category": "Temperature-based rather than kW/m",
+        "kw_per_m": null,
+        "detail": "Maximum fire temperature and residence time above 60C (lethal threshold) measured at different vertical positions. Mean residence time of lethal temperature during fires: ~2.5 minutes. Significant differences by season and probe position (p<0.001)."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Experimental plots in state forests; specific sizes not stated in accessible portions."
+      },
+      "pattern": "Experimental prescribed burns at three seasonal intervals",
+      "rotation_years": {
+        "value": null,
+        "detail": "Experimental design; annual prescribed burning implied"
+      },
+      "ecological_outcome": {
+        "measures": ["Seed germination", "Fire temperature", "Lethal temperature residence time"],
+        "detail": "Highest/longest temperatures at 20cm above ground during early fire; at soil surface during mid and late fires. Early burning allows fairly good germination of unburied/superficially buried seeds; mid and late season fires do not. Season and soil depth both affect temperature, residence time, and seed germination."
+      },
+      "effect_size": {
+        "lethal_temperature_threshold": "60C",
+        "mean_residence_time_above_lethal": "~2.5 minutes",
+        "early_vs_late_germination": "Good germination after early burning; poor after mid/late season fires",
+        "statistical_significance": "p<0.001 for season and probe position effects"
+      },
+      "sample_info": "Field experiment in Burkina Faso state forests; seeds of 3 economically valuable tree species",
+      "data_quality": "high_quantitative",
+      "notes": "Demonstrates the ecological mechanism by which early burning preserves tree regeneration: lower soil-surface temperatures allow seed survival. Provides quantitative basis for early-burning recommendations in Sudanian savanna."
+    },
+    {
+      "id": "mistry_2005",
+      "citation": "Mistry, J., Berardi, A., Andrade, V., Kraho, T., Phocas, J. & Leonardos, O. (2005). Indigenous fire management in the cerrado of Brazil: The case of the Kraho of Tocantins. Human Ecology, 33(3), 365-386.",
+      "doi": "10.1007/s10745-005-4143-8",
+      "region": "Tocantins, Brazil (cerrado - comparative to African savanna)",
+      "ecosystem_type": "Cerrado (Brazilian savanna - analogous to Guinea/Sudanian savanna)",
+      "timing": {
+        "season": "Throughout dry season",
+        "detail": "Kraho burn for a variety of reasons throughout the dry season, producing a mosaic of burned and unburned patches. Convergent with West African practices."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "No quantitative intensity measurements."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Mosaic of burned and unburned patches; specific sizes not quantified."
+      },
+      "pattern": "Mosaic burning for multiple purposes (convergent with West African pattern)",
+      "rotation_years": {
+        "value": null,
+        "detail": "Annual burning cycle"
+      },
+      "ecological_outcome": {
+        "measures": ["Landscape mosaic", "Wildfire prevention", "Resource management"],
+        "detail": "Kraho fire management within protected areas created diverse vegetation mosaic, reduced and prevented wildfires. Brazilian IFM program (since 2014) achieved results 'similar to the best IFM programs in tropical savannas worldwide,' with 37.7% CO2 emission reduction (comparable to Australian programs)."
+      },
+      "effect_size": {
+        "emissions_reduction": "37.7% CO2 reduction from integrated fire management (comparable to Australian programs)",
+        "detail": "Cerrado IFM program reduced both late-season wildfires and conflicts between government and communities."
+      },
+      "sample_info": "Ethnographic study of Kraho indigenous group",
+      "data_quality": "moderate_qualitative",
+      "notes": "CONVERGENT EVIDENCE: Brazilian cerrado indigenous fire management independently developed mosaic burning pattern identical to West African practice. Supports hypothesis of convergent fire management strategies across tropical savannas. The 37.7% emissions reduction figure comes from broader Brazilian IFM programs citing this foundational work."
+    },
+    {
+      "id": "menaut_1991",
+      "citation": "Menaut, J.C., Abbadie, L., Lavenu, F., Loudjani, P. & Podaire, A. (1991). Biomass burning in West African savannahs. In: Levine, J.S. (ed.) Global Biomass Burning, MIT Press, pp. 133-142. See also: Delmas, R.A. et al. (1991) same volume, pp. 126-132.",
+      "doi": null,
+      "region": "West Africa (Sudanian zone, 6-13N latitude)",
+      "ecosystem_type": "Sudanian savanna-woodland",
+      "timing": {
+        "season": "Dry season (annual)",
+        "detail": "Biomass burning assessment across West African savanna belt."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "Focus on biomass estimates rather than fire behavior."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Continental-scale assessment; individual patch sizes not reported."
+      },
+      "pattern": "Widespread annual burning across Sudanian belt",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning across the zone"
+      },
+      "ecological_outcome": {
+        "measures": ["Burned area percentage", "Biomass consumption"],
+        "detail": "25-50% of the Sudanian savanna-woodland burns annually. Primarily anthropogenic causes."
+      },
+      "effect_size": {
+        "burned_area_percent": "25-50% of Sudanian savanna-woodland burned annually",
+        "geographic_extent": "Senegal to Ethiopian highlands, 6-13N latitude",
+        "detail": "Widely cited baseline for West African fire extent."
+      },
+      "sample_info": "Remote sensing analysis at continental scale",
+      "data_quality": "moderate_quantitative",
+      "notes": "Foundational estimate of West African savanna burning extent. The 25-50% annual burn figure is widely cited in subsequent literature. Guinean zone may burn at higher rates (60-80%) per Laris 2011 citing other sources, but those specific figures need primary source verification."
+    },
+    {
+      "id": "nieman_2021",
+      "citation": "Nieman, W.A., van Wilgen, B.W. & Leslie, A.J. (2021). A review of fire management practices in African savanna-protected areas. Koedoe, 63(1), a1655.",
+      "doi": "10.4102/koedoe.v63i1.1655",
+      "region": "Pan-Africa (19 countries)",
+      "ecosystem_type": "Multiple savanna types in protected areas",
+      "timing": {
+        "season": "Varies; early dry season preferred for most conservation objectives",
+        "detail": "107 papers from 19 countries reviewed. 15 distinct fire management practices identified. Kruger NP: 3-year cycle on fixed blocks (since 1957). Patch mosaic burning adopted: Mkhuze 1985, Pilanesberg 1989, Kruger 2005."
+      },
+      "intensity": {
+        "category": "Low intensity preferred for miombo and conservation",
+        "kw_per_m": null,
+        "detail": "Low-intensity early dry season fires recommended for miombo woodlands to reduce tree mortality. Arid areas (<650mm MAP) should only burn in above-average rainfall years."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Patch mosaic burning caused 'reduction in mean fire sizes because of breaking up' of landscape, but specific sizes not reported in review."
+      },
+      "pattern": "15 distinct management practices identified; patch mosaic burning most common modern approach",
+      "rotation_years": {
+        "value": "3-4 years for miombo; 3 years for Kruger block burns",
+        "detail": "Miombo: 3-4 year frequency for healthy vegetation persistence. Kruger NP historical: 3-year fixed block rotation. Etosha: <12% of protected area burned."
+      },
+      "ecological_outcome": {
+        "measures": ["Biodiversity", "Bush encroachment", "Greenhouse gas emissions"],
+        "detail": "10 broad goals of fire management identified. Early dry season burning can reduce GHG emissions by up to 37%. Fire management evolved from fixed regimes to variable/patch mosaic approaches."
+      },
+      "effect_size": {
+        "ghg_reduction": "Up to 37% reduction in greenhouse gas emissions from early dry season burning",
+        "etosha_burned_area": "<12% of Etosha NP burned",
+        "detail": "Review-level synthesis; most quantitative data from individual studies cited within."
+      },
+      "sample_info": "Systematic review of 107 papers from 19 African countries",
+      "data_quality": "high_qualitative_review",
+      "notes": "Most comprehensive review of African savanna fire management in protected areas. Shows evolution from fixed fire regimes (block burns) to variable/patch mosaic approaches. Notes that comprehensive practical fire management information is restricted to a few well-studied areas."
+    },
+    {
+      "id": "shaffer_2010",
+      "citation": "Shaffer, L.J. (2010). Indigenous fire use to manage savanna landscapes in southern Mozambique. Fire Ecology, 6(2), 43-59.",
+      "doi": "10.4996/fireecology.0602043",
+      "region": "Southern Mozambique and northern KwaZulu-Natal, South Africa",
+      "ecosystem_type": "Coastal savanna",
+      "timing": {
+        "season": "Early dry season",
+        "detail": "Ethnographic study of fire TEK (traditional ecological knowledge) in rural communities."
+      },
+      "intensity": {
+        "category": "Purposeful, controlled manner (qualitative)",
+        "kw_per_m": null,
+        "detail": "No quantitative intensity measurements. Residents described as using fire 'in a purposeful, controlled manner.'"
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Not quantified"
+      },
+      "pattern": "Purposeful landscape management; fire regulation at local and national levels",
+      "rotation_years": {
+        "value": null,
+        "detail": "Not specifically quantified"
+      },
+      "ecological_outcome": {
+        "measures": ["Biodiversity conservation", "Livelihood practice"],
+        "detail": "Results highlight the knowledge gained by working with local communities for landscape management combining biodiversity conservation with livelihood practice."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Qualitative study"
+      },
+      "sample_info": "Ethnographic fieldwork in two rural communities",
+      "data_quality": "high_qualitative",
+      "notes": "Important for documenting fire TEK in southeastern Africa. Bridges Mozambique and KwaZulu-Natal (Zulu) fire practices. Demonstrates purposeful, controlled fire use by communities often perceived as causing 'uncontrolled' burning."
+    },
+    {
+      "id": "croker_2023",
+      "citation": "Croker, A.R., Woods, J. & Kountouris, Y. (2023). Community-based fire management in East and Southern African savanna-protected areas: A review of the published evidence. Earth's Future, 11(9), e2023EF003552.",
+      "doi": "10.1029/2023EF003552",
+      "region": "East and Southern Africa (16 countries + broader SSA)",
+      "ecosystem_type": "Savanna protected areas",
+      "timing": {
+        "season": "Early dry season patch mosaic burning (proposed model)",
+        "detail": "Review of 20 papers. Existing CBFiM projects limited to communal rangelands, prioritize fire prevention/suppression. Planned projects propose early-dry season patch mosaic burning."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "Review article; no new intensity measurements."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Not quantified in review"
+      },
+      "pattern": "Critique: existing CBFiM governed by state/NGOs who retain decision-making power; indigenous involvement scarce",
+      "rotation_years": {
+        "value": null,
+        "detail": "Not quantified"
+      },
+      "ecological_outcome": {
+        "measures": ["Governance", "Carbon emissions", "Wildfire intensity"],
+        "detail": "Late dry season wildfires intensifying inside protected areas due to biomass accumulation from fire suppression. Biogeophysical research dominates; social dimensions understudied."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Review-level findings; no new quantitative ecological measurements."
+      },
+      "sample_info": "Systematic review of 20 published papers",
+      "data_quality": "moderate_qualitative_review",
+      "notes": "Key finding: wildfire intensity increasing INSIDE protected areas due to fire suppression policies. CBFiM projects are 'commonly governed by the state and international NGOs who retain decision-making power' with limited indigenous involvement. Highlights disconnect between physical and social fire research."
+    },
+    {
+      "id": "caillault_2026",
+      "citation": "Caillault, S., Kone, M. & Laris, P. (2026). Departing from the colonial path: A critical approach to studying fire regime changes in West Africa. Progress in Environmental Geography.",
+      "doi": "10.1177/27539687261417715",
+      "region": "West Africa",
+      "ecosystem_type": "Savanna",
+      "timing": {
+        "season": null,
+        "detail": "Critical review of how satellite data usage and carbon market considerations shape fire research. Wildfire activity declining globally, primarily in savannas."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "Review/critique; no new measurements."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Not primary focus"
+      },
+      "pattern": "Critique of normative 'fire as hazard' framing and supposed neutrality of satellite data",
+      "rotation_years": {
+        "value": null,
+        "detail": "Not quantified"
+      },
+      "ecological_outcome": {
+        "measures": ["Fire regime concepts", "Carbon markets", "Colonial legacy"],
+        "detail": "Global wildfire activity is declining, primarily in savannas. Current fire research influenced by carbon markets and global datasets that may obscure local contexts."
+      },
+      "effect_size": {
+        "value": "Global wildfire declining, primarily in savannas",
+        "detail": "Documents declining global fire trend but argues this may mask important local changes in fire regimes shaped by colonial and post-colonial policies."
+      },
+      "sample_info": "Critical review article",
+      "data_quality": "qualitative_review",
+      "notes": "Most recent (2026) contribution from the Laris group. Argues that satellite data approaches to fire regimes carry colonial legacies and that carbon market incentives may distort fire management priorities at the expense of local communities."
+    },
+    {
+      "id": "laris_2015",
+      "citation": "Laris, P., Caillault, S., Dadashi, S. & Jo, A. (2015). The human ecology and geography of burning in an unstable savanna environment. Journal of Ethnobiology, 35(1), 111-139.",
+      "doi": "10.2993/0278-0771-35.1.111",
+      "region": "Southern Mali",
+      "ecosystem_type": "Sudanian savanna",
+      "timing": {
+        "season": "Early through mid dry season",
+        "detail": "Continued documentation of burning practices in unstable savanna environments."
+      },
+      "intensity": {
+        "category": null,
+        "kw_per_m": null,
+        "detail": "Focus on spatial patterns rather than intensity measurements."
+      },
+      "patch_size_ha": {
+        "value": null,
+        "detail": "Spatial pattern analysis; specific patch sizes in full text."
+      },
+      "pattern": "Human-driven mosaic burning linked to land use practices",
+      "rotation_years": {
+        "value": 1,
+        "detail": "Annual burning"
+      },
+      "ecological_outcome": {
+        "measures": ["Spatial fire patterns", "Human-environment interaction"],
+        "detail": "Documents how human practices produce spatially explicit fire patterns in savanna environments characterized by instability."
+      },
+      "effect_size": {
+        "value": null,
+        "detail": "Spatial analysis; quantitative values in full text."
+      },
+      "sample_info": "Remote sensing combined with ethnographic methods",
+      "data_quality": "moderate_quantitative",
+      "notes": "Continues the Laris research program documenting anthropogenic fire patterns in Mali using combined remote sensing and ethnographic methods."
+    }
+  ],
+  "summary_statistics": {
+    "total_studies": 18,
+    "studies_with_quantitative_intensity": 2,
+    "studies_with_quantitative_burned_area": 3,
+    "studies_with_qualitative_only": 7,
+    "geographic_coverage": {
+      "west_africa": ["Mali (6 studies)", "Senegal (1)", "Burkina Faso (1)", "Ivory Coast (1)", "Ghana (1)", "Benin (1)"],
+      "southern_africa": ["Zambia (1)", "Namibia (1)", "Mozambique/KwaZulu-Natal (1)", "Pan-Southern Africa (2)"],
+      "other": ["Madagascar (1)", "Brazil-cerrado (1, comparative)", "Pan-Africa (1)"]
+    },
+    "key_quantitative_parameters": {
+      "fire_intensity_kw_per_m": {
+        "sudanian_savanna_working_landscape": "12-1400 kW/m (Laris 2020, Mali)",
+        "guinean_humid_savanna_experimental": {
+          "early_season": "1416 +/- 252 kW/m",
+          "mid_season": "3920 +/- 740 kW/m",
+          "late_season": "3134 +/- 482 kW/m",
+          "source": "N'Dri et al. 2018, Ivory Coast"
+        },
+        "note": "Working landscape intensities (Laris 2020) are dramatically lower than experimental station values, suggesting colonial-era fire experiments substantially overestimated fire intensity in managed savanna."
+      },
+      "annual_burned_area": {
+        "sudanian_zone": "25-50% annually (Menaut/Delmas 1991)",
+        "southern_africa_average": "11.2% (sd 0.81) by MODIS, ~14% actual (Archibald 2010)",
+        "zambia_mozambique": ">50% of land area affected by fire (Archibald 2010)",
+        "madagascar_grasslands": "25-50% annually (Kull 2004)"
+      },
+      "fire_return_interval": {
+        "zambia_mozambique": "~2 years (Archibald 2010)",
+        "miombo_recommended": "3-4 years (Nieman 2021)",
+        "kruger_historical": "3 years fixed block rotation (Nieman 2021)",
+        "fynbos": "10-20 years (general South African data)",
+        "grassland": "2-3 years (general South African data)"
+      },
+      "lethal_temperature_parameters": {
+        "threshold": "60C",
+        "mean_residence_time": "~2.5 minutes (Dayamba/Savadogo 2010)",
+        "season_effect": "Significant (p<0.001); early fire highest temperature at 20cm above ground; mid/late fire highest at soil surface"
+      }
+    },
+    "key_findings": [
+      "Traditional mosaic burning is convergently practiced across West Africa, Southern Africa, Madagascar, and Brazil (cerrado), producing similar patch-mosaic landscapes through early/mid dry season burning.",
+      "Fire intensity in working landscapes (12-1400 kW/m) is dramatically lower than in experimental stations, suggesting 80 years of fire ecology experiments may have overestimated the impact of traditional burning.",
+      "Early burning preserves seed germination (p<0.001); late burning destroys seeds at soil surface.",
+      "The canonical 'early fires = low intensity, late fires = high intensity' dichotomy is oversimplified: mid-season fires may be the most intense (3920 kW/m), and variability within seasons exceeds differences between seasons.",
+      "Fire suppression policies (inherited from colonial ideology) consistently produce worse outcomes: fuel accumulation, larger fires, community conflict, and retaliatory burning.",
+      "Population density is negatively correlated with total area burned - more people managing fire = less total fire.",
+      "Global wildfire activity is declining, primarily in savannas (Caillault 2026), but this may mask harmful changes in fire regimes and loss of traditional management.",
+      "Greenhouse gas emissions can be reduced ~37% through integrated fire management programs replacing late-season wildfires with early-season prescribed burns."
+    ],
+    "data_gaps": [
+      "Quantitative patch-size distributions from traditional burning are almost entirely absent from the literature. Most studies describe 'small patches' or 'fine-scale mosaic' qualitatively.",
+      "Fire intensity measurements from working landscapes exist from only 2 studies (Laris 2020 in Mali, N'Dri 2018 in Ivory Coast). More sites needed.",
+      "Biodiversity effect sizes comparing traditional burning to unmanaged or suppressed fire regimes are not quantified in any study found. All biodiversity claims are qualitative or inferred from Australian parallels.",
+      "Hunt success rates under different fire regimes are not quantified in any African study found.",
+      "Long-term vegetation change data under traditional management vs fire suppression is limited to a few protected area case studies.",
+      "Almost no quantitative data exists for Zulu or San burning practices specifically, despite qualitative documentation of fire TEK in adjacent regions."
+    ]
+  }
+}

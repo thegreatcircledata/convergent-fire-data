@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "analysis": "Convergent fire management cross-cultural test",
+    "date": "2026-03-31",
+    "n_primary_cultures": 3,
+    "culture_names": [
+      "aboriginal_australian",
+      "native_californian",
+      "west_african"
+    ],
+    "studies_per_culture": {
+      "aboriginal_australian": 22,
+      "native_californian": 22,
+      "west_african": 22
+    },
+    "total_studies": 66,
+    "n_iterations": 10000
+  },
+  "parameter_convergence": {
+    "timing": {
+      "convergence_index": 1.0,
+      "converged_value": "early_dry",
+      "modes_by_culture": {
+        "aboriginal_australian": "early_dry",
+        "native_californian": "early_dry",
+        "west_african": "early_dry"
+      },
+      "n_cultures": 3,
+      "n_categories": 4,
+      "p_value": 0.0608,
+      "null_mean": 0.5632666666666666
+    },
+    "intensity": {
+      "convergence_index": 1.0,
+      "converged_value": "low",
+      "modes_by_culture": {
+        "aboriginal_australian": "low",
+        "native_californian": "low",
+        "west_african": "low"
+      },
+      "n_cultures": 3,
+      "n_categories": 3,
+      "p_value": 0.1148,
+      "null_mean": 0.6294333333333334
+    },
+    "pattern": {
+      "convergence_index": 1.0,
+      "converged_value": "mosaic",
+      "modes_by_culture": {
+        "aboriginal_australian": "mosaic",
+        "native_californian": "mosaic",
+        "west_african": "mosaic"
+      },
+      "n_cultures": 3,
+      "n_categories": 5,
+      "p_value": 0.0384,
+      "null_mean": 0.5205333333333334
+    },
+    "rotation_years": {
+      "convergence_index": 0.7167256760046665,
+      "medians_by_culture": {
+        "aboriginal_australian": 1.0,
+        "native_californian": 9.5,
+        "west_african": 1.0
+      },
+      "between_culture_sd": 4.006938426723769,
+      "total_possible_sd": 14.145081595145832,
+      "n_cultures": 3,
+      "p_value": 0.0931
+    },
+    "patch_size_ha": {
+      "convergence_index": 0.6244249908898114,
+      "medians_by_culture": {
+        "aboriginal_australian": 10.000000000000002,
+        "west_african": 0.5
+      },
+      "between_culture_sd": 1.4978661367769956,
+      "total_possible_sd": 3.9881943698163953,
+      "n_cultures": 2,
+      "p_value": 0.3886
+    }
+  },
+  "fisher_combined": {
+    "parameters_tested": [
+      "timing",
+      "intensity",
+      "pattern",
+      "rotation_years",
+      "patch_size_ha"
+    ],
+    "p_values": [
+      0.0608,
+      0.1148,
+      0.0384,
+      0.0931,
+      0.3886
+    ],
+    "chi2": 23.087425882466107,
+    "df": 10,
+    "combined_p": 0.010428434455209024
+  },
+  "additional_cultures_summary": {
+    "Krah\u00f4": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": "low",
+      "pattern_mode": "mosaic"
+    },
+    "Xavante": {
+      "n_studies": 2,
+      "timing_mode": null,
+      "intensity_mode": "low",
+      "pattern_mode": "mosaic"
+    },
+    "Brazilian Cerrado (general/modern IFM incorporating indigenous knowledge)": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": null,
+      "pattern_mode": "mosaic"
+    },
+    "Brazilian Cerrado (IFM program with indigenous knowledge integration)": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": null,
+      "pattern_mode": null
+    },
+    "Brazilian Cerrado (general fire ecology)": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": null,
+      "pattern_mode": null
+    },
+    "Brazilian Cerrado (fire ecology, Pivello synthesis)": {
+      "n_studies": 1,
+      "timing_mode": "wet_season",
+      "intensity_mode": null,
+      "pattern_mode": null
+    },
+    "Mizo (and other NE Indian tribal groups)": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": "high",
+      "pattern_mode": null
+    },
+    "Multiple NE Indian tribal groups (Naga, Mizo, Khasi, etc.)": {
+      "n_studies": 1,
+      "timing_mode": "wet_season",
+      "intensity_mode": null,
+      "pattern_mode": null
+    },
+    "Dayak (multiple subgroups: Mualang, Jangkang, Kanume, etc.)": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": "high",
+      "pattern_mode": null
+    },
+    "Dayak (Sanggau, West Kalimantan)": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": "high",
+      "pattern_mode": null
+    },
+    "Scottish/British (muirburn tradition)": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": "low",
+      "pattern_mode": "mosaic"
+    },
+    "Scottish/British (quantitative peatland burning assessment)": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": "low",
+      "pattern_mode": "mosaic"
+    },
+    "Norwegian coastal heathland (traditional)": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": "low",
+      "pattern_mode": "mosaic"
+    },
+    "Swedish forestry (prescribed burning tradition, Wretlind)": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": "moderate",
+      "pattern_mode": null
+    },
+    "Kazakh pastoral (post-Soviet disruption as natural experiment)": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": "high",
+      "pattern_mode": null
+    },
+    "Kazakh/Eurasian steppe (grazing-fire interaction)": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": "high",
+      "pattern_mode": null
+    },
+    "Mongolian pastoral": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": null,
+      "pattern_mode": "mosaic"
+    },
+    "Maasai": {
+      "n_studies": 1,
+      "timing_mode": "late_dry",
+      "intensity_mode": null,
+      "pattern_mode": "mosaic"
+    },
+    "Khwe-San and Mbukushu": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": "low",
+      "pattern_mode": null
+    },
+    "Local communities in southern Mozambique": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": null,
+      "pattern_mode": null
+    },
+    "Khoekhoe (Khoikhoi) herders": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": null,
+      "pattern_mode": null
+    },
+    "Maori": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": null,
+      "pattern_mode": "ring"
+    },
+    "Kanume people (Melanesian)": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": "low",
+      "pattern_mode": "ring"
+    },
+    "Native American Great Plains (multiple nations)": {
+      "n_studies": 1,
+      "timing_mode": "early_dry",
+      "intensity_mode": "moderate",
+      "pattern_mode": "mosaic"
+    },
+    "Malian farmers (West African savanna -- included for cross-reference)": {
+      "n_studies": 1,
+      "timing_mode": null,
+      "intensity_mode": "low",
+      "pattern_mode": "mosaic"
+    }
+  }
+}

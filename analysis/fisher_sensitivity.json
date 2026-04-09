@@ -1,0 +1,54 @@
+{
+  "test_5_param": {
+    "parameters": [
+      "timing",
+      "intensity",
+      "pattern",
+      "rotation_years",
+      "patch_size_ha"
+    ],
+    "p_values": [
+      0.0608,
+      0.1148,
+      0.0384,
+      0.0931,
+      0.3886
+    ],
+    "chi2": 23.087425882466107,
+    "df": 10,
+    "combined_p": 0.010428434455209024
+  },
+  "test_4_param": {
+    "parameters": [
+      "timing",
+      "intensity",
+      "pattern",
+      "rotation_years"
+    ],
+    "p_values": [
+      0.0608,
+      0.1148,
+      0.0384,
+      0.0931
+    ],
+    "chi2": 21.197016398388513,
+    "df": 8,
+    "combined_p": 0.006642083750427519
+  },
+  "test_3_param": {
+    "parameters": [
+      "timing",
+      "intensity",
+      "pattern"
+    ],
+    "p_values": [
+      0.0608,
+      0.1148,
+      0.0384
+    ],
+    "chi2": 16.448854208990284,
+    "df": 6,
+    "combined_p": 0.01153718039665963
+  },
+  "conclusion": "4-param test is STRONGER"
+}

@@ -1,0 +1,455 @@
+{
+  "metadata": {
+    "title": "Native Californian Fire Management Parameters from Published Scientific Literature",
+    "compiled": "2026-03-31",
+    "description": "Quantitative and qualitative fire management parameters extracted from published studies of Native Californian burning practices. Parameters include timing, intensity, patch size, pattern, rotation interval, ecological outcomes, and effect sizes.",
+    "notes": "Values marked null indicate the parameter was not reported in that study. data_quality indicates whether values are directly measured (quantitative), described without numbers (qualitative), or estimated from indirect evidence (inferred)."
+  },
+  "studies": [
+    {
+      "id": "stephens_2007_grassland",
+      "citation": "Stephens, S.L., Martin, R.E., Clinton, N.E. (2007) Prehistoric fire area and emissions from California's forests, woodlands, shrublands, and grasslands. Forest Ecology and Management 251(3): 205-216.",
+      "ecosystem_type": "grassland",
+      "timing": "Late summer to fall (primary); spring burns also documented",
+      "intensity": "Low",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": 1800000,
+      "total_annual_area_burned_note": "Total across ALL California vegetation types; grasslands contributed the largest share. Prehistoric estimate for entire state.",
+      "pattern": "Broadcast",
+      "rotation_years": {"median_fire_return_interval": 3, "range": [1, 3]},
+      "ecological_outcome": "Maintenance of open grassland; prevention of shrub encroachment; promotion of seed-bearing grasses and forbs",
+      "effect_size": "Modern (1950-1999) burn area is only 5.6% of pre-settlement rates, indicating >90% reduction in fire activity after suppression",
+      "notes": "Grassland fire intervals based primarily on ethnographic accounts of Native American burning practices. The 1.8M ha/yr total is for all California vegetation combined. Roughly half from lightning, half from Indigenous burning.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "stephens_2007_oak_woodland",
+      "citation": "Stephens, S.L., Martin, R.E., Clinton, N.E. (2007) Prehistoric fire area and emissions from California's forests, woodlands, shrublands, and grasslands. Forest Ecology and Management 251(3): 205-216.",
+      "ecosystem_type": "oak woodland",
+      "timing": "Late summer to fall",
+      "intensity": "Low to moderate",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Mosaic; fine-scale heterogeneity",
+      "rotation_years": {"median_fire_return_interval": 8, "range": [5, 10]},
+      "ecological_outcome": "Acorn production enhancement; understory clearing; pest reduction in leaf litter",
+      "effect_size": null,
+      "notes": "MFRI estimated as grand mean of all individual fire-scar studies. Oak woodland fire regime dominated by human ignitions due to high population densities near these resources.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "stephens_2007_mixed_conifer",
+      "citation": "Stephens, S.L., Martin, R.E., Clinton, N.E. (2007) Prehistoric fire area and emissions from California's forests, woodlands, shrublands, and grasslands. Forest Ecology and Management 251(3): 205-216.",
+      "ecosystem_type": "mixed conifer forest",
+      "timing": "Late summer to fall",
+      "intensity": "Low to moderate surface fire",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Mosaic of low-severity surface fire",
+      "rotation_years": {"median_fire_return_interval": 11, "range": [5, 17]},
+      "ecological_outcome": "Fuel load reduction; maintenance of open forest structure; prevention of stand-replacing crown fires",
+      "effect_size": null,
+      "notes": "Combined lightning and anthropogenic ignitions. Yellow pine MFRI ~7 years; dry mixed conifer ~11 years; moist mixed conifer longer.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "stephens_2007_shrubland",
+      "citation": "Stephens, S.L., Martin, R.E., Clinton, N.E. (2007) Prehistoric fire area and emissions from California's forests, woodlands, shrublands, and grasslands. Forest Ecology and Management 251(3): 205-216.",
+      "ecosystem_type": "shrubland (chaparral)",
+      "timing": "Late summer to early fall",
+      "intensity": "High (stand-replacing crown fires in natural regime); Low when anthropogenically managed at short intervals",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Broadcast or strip in anthropogenic regime; stand-replacing in natural regime",
+      "rotation_years": {"median_fire_return_interval": 30, "range": [20, 90]},
+      "ecological_outcome": "Type conversion from shrubland to grassland at high frequencies; maintenance of shrubland at natural intervals",
+      "effect_size": null,
+      "notes": "Shrublands had longest FRI in lowland ecosystems. Natural lightning-driven FRI may have been even longer (50-150 years) in some coastal ranges.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "keeley_2002_coastal_chaparral",
+      "citation": "Keeley, J.E. (2002) Native American impacts on fire regimes of the California coastal ranges. Journal of Biogeography 29(3): 303-320.",
+      "ecosystem_type": "coastal chaparral and shrubland",
+      "timing": "Fall (Santa Ana wind conditions); also spring for grassland maintenance",
+      "intensity": "High in natural chaparral fires; Low in anthropogenic grassland maintenance fires near settlements",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Mosaic near settlements; clearing of shrublands around villages",
+      "rotation_years": {"natural_lightning_FRI": "60-100+ years in coastal ranges", "anthropogenic_FRI_near_settlements": "3-10 years", "note": "No lightning fires recorded in 60-year Santa Monica Mountains record"},
+      "ecological_outcome": "Type conversion from shrubland to grassland near settlements; reduced rattlesnake habitat; reduced ambush risk; enhanced forb/grass food resources",
+      "effect_size": "Fires more frequent than once per decade extirpate obligate-seeding chaparral species (Ceanothus, Arctostaphylos). Fires at 3-5 year intervals convert coastal sage scrub to grass/shrub mixture.",
+      "notes": "Keeley argued that lightning fire frequency in coastal CA was among lowest in North America, while pre-Columbian population density was among the highest. Anthropogenic burning was instrumental in converting shrubland to grassland. Divergent finding: Keeley questioned whether Native burning was always ecologically beneficial, noting potential loss of biodiversity in chaparral communities from over-frequent burning.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "anderson_2005_multiple",
+      "citation": "Anderson, M.K. (2005) Tending the Wild: Native American Knowledge and the Management of California's Natural Resources. University of California Press, Berkeley. 526 pp.",
+      "ecosystem_type": "Multiple: grassland, oak woodland, mixed conifer, chaparral, montane meadow, coastal prairie, riparian",
+      "timing": "Multiple seasons depending on target species and ecosystem; fall burning most common for grasslands and oak woodlands; spring burning for some shrub coppicing",
+      "intensity": "Low (intentional small, low-intensity surface fires)",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Mosaic; fine-scale heterogeneity; species-specific targeted burning",
+      "rotation_years": {"general": "1-5 years for grasslands; 3-8 years for shrub coppicing; species-dependent"},
+      "ecological_outcome": "Enhanced production of culturally significant species through coppicing, pruning, and burning. Increased useful shoot production from managed vs. unmanaged shrubs. 70+ documented reasons for burning (per Lewis 1973).",
+      "effect_size": "Table in book (p. 216): Western Mono managed shrubs produced more useful shoots than unmanaged shrubs (exact fold-change in book text). Indigenous burning maintained grassland biodiversity and prevented shrub encroachment.",
+      "notes": "Primarily ethnographic and ethnohistorical evidence from extensive interviews with tribal elders. Table 3 (p. 138) documents indigenous burning to cultivate food resources. Template for documenting disturbance regimes on p. 351. Book is the most comprehensive single source on Native Californian plant management but presents relatively few quantitative fire parameters.",
+      "data_quality": "qualitative"
+    },
+    {
+      "id": "lewis_1973",
+      "citation": "Lewis, H.T. (1973) Patterns of Indian Burning in California: Ecology and Ethnohistory. Ballena Press Anthropological Papers No. 1. Ramona, CA.",
+      "ecosystem_type": "Multiple: grassland, chaparral, oak woodland, conifer forest",
+      "timing": "Multiple seasons; varied by purpose and vegetation type",
+      "intensity": "Low (spatially small, low-intensity surface fires)",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Mosaic; small patchy fires independent of distance from village or village size",
+      "rotation_years": null,
+      "ecological_outcome": "Clearing land; controlling game; improving seed production; reducing heavy overgrowth; maintaining open parklands",
+      "effect_size": "Without controlled Indian burning, much of California's plant and wildlife diversity would have been destroyed prior to white contact (Lewis's thesis).",
+      "notes": "Foundational ethnohistorical work documenting 70 reasons for indigenous burning condensed into 11 categories by Williams (2005). Fire patterns appeared independent of climatic fluctuations and dependent on human disturbance patterns. Specific quantitative parameters (FRI, patch size) not systematically reported in this primarily ethnohistorical work.",
+      "data_quality": "qualitative"
+    },
+    {
+      "id": "lightfoot_parrish_2009",
+      "citation": "Lightfoot, K.G. & Parrish, O. (2009) California Indians and Their Environment: An Introduction. University of California Press, Berkeley. California Natural History Guides Vol. 96.",
+      "ecosystem_type": "Multiple: coastal prairie, oak savanna, montane meadow, mixed conifer",
+      "timing": "Season-dependent; primary burning in late summer and fall",
+      "intensity": "Low to moderate",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Pyrodiversity: landscape mosaic created by varied fire regimes",
+      "rotation_years": {"note": "Phytolith analysis in East Bay hills suggests fire frequency of 5 years or less"},
+      "ecological_outcome": "Maintenance of coastal prairies, oak savannahs, and montane meadows as fire-dependent communities. Pyrodiversity supporting biodiversity.",
+      "effect_size": null,
+      "notes": "Synthesis work proposing California Indians as 'pyrodiversity collectors' rather than proto-agriculturalists. The book is a comprehensive introduction citing extensive primary literature. Specific quantitative parameters are drawn from cited studies rather than new data. Phytolith data from East Bay hills indicates >5-yr fire frequency for several hundred years pre-contact.",
+      "data_quality": "qualitative"
+    },
+    {
+      "id": "kimmerer_lake_2001",
+      "citation": "Kimmerer, R.W. & Lake, F.K. (2001) Maintaining the Mosaic: The Role of Indigenous Burning in Land Management. Journal of Forestry 99(11): 36-41.",
+      "ecosystem_type": "Multiple: temperate forests, grasslands, woodlands (pan-North American with California examples)",
+      "timing": "Spring and autumn in temperate regions; early dry season in tropical savannas",
+      "intensity": "Low; cooler, moister conditions than lightning fires",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Mosaic; landscape heterogeneity; smaller patches than lightning-ignited fires",
+      "rotation_years": {"note": "Cultural burning decreases fire return interval compared to lightning-only regime; extends burning season"},
+      "ecological_outcome": "Increased yield and diversity of subsistence foods; maintenance of fire-dependent ecosystems; reduced wildfire risk through fuel reduction; habitat heterogeneity",
+      "effect_size": "Indigenous burning results in smaller, less intense fires on average compared to lightning fires, reducing physical threat of wildfire and increasing habitat heterogeneity.",
+      "notes": "Influential synthesis paper arguing for integration of TEK into modern fire management. Key concept: aboriginal fire creates and maintains landscape mosaics. Primarily a conceptual and review paper; quantitative parameters drawn from cited literature rather than new measurements.",
+      "data_quality": "qualitative"
+    },
+    {
+      "id": "lake_2007",
+      "citation": "Lake, F.K. (2007) Traditional Ecological Knowledge to Develop and Maintain Fire Regimes in Northwestern California, Klamath-Siskiyou Bioregion: Management and Restoration of Culturally Significant Habitats. PhD dissertation, Oregon State University.",
+      "ecosystem_type": "Mixed conifer forest, oak woodland, riparian, montane meadow (Klamath-Siskiyou bioregion)",
+      "timing": "Early summer and fall (primary); occasional early spring burns",
+      "intensity": "Low to moderate",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Mosaic; species-specific targeted burning",
+      "rotation_years": {"forbs_grasses_white_oak": {"range": [2, 7], "note": "Burned primarily in early summer or fall"}, "hazel": {"range": [3, 8], "note": "Burned primarily in early spring and fall"}},
+      "ecological_outcome": "Enhancement of culturally significant species; maintenance of forest structure; reduction of fuel loads; promotion of habitat diversity for game species",
+      "effect_size": null,
+      "notes": "Comprehensive TEK-based dissertation documenting Karuk fire management. Forested areas in northern California adapted to frequent low-intensity fire from human and natural ignitions for >1000 years. Data derived from interviews with Karuk tribal elders and practitioners combined with ecological field studies. Open access; not copyright protected per tribal agreement.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "hankins_2013_riparian",
+      "citation": "Hankins, D.L. (2013) The effects of indigenous prescribed fire on riparian vegetation in central California. Ecological Processes 2:24.",
+      "ecosystem_type": "Valley foothill riparian",
+      "timing": "Fall (increased overall and native richness); spring (increased native richness only); summer (also tested)",
+      "intensity": "Low",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Targeted burns in riparian corridors",
+      "rotation_years": null,
+      "ecological_outcome": "Increased proportion of native to non-native plants; increased native species richness; fall burning most effective for overall richness",
+      "effect_size": "Fall burning increased overall and native species richness. Spring burning increased only native richness. Divergent finding: overall evenness DECREASED with fall burns (contrasting with expectation that burning always promotes biodiversity increase). Spring and summer burning increased evenness.",
+      "notes": "One of few quantitative experimental studies of indigenous prescribed fire in California. Conducted in Wintun (Patwin) and Plains Miwok traditional territories. Statistical analysis used standard least squares model with REML adjustment. Open access (Creative Commons). Hankins is Plains Miwok and a pyrogeographer at Chico State.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "hankins_2015_oak",
+      "citation": "Hankins, D.L. (2015) Restoring indigenous prescribed fires to California oak woodlands. In: Standiford, R.B., Purcell, K.L. (tech. coords.) Proceedings of the seventh California oak symposium. Gen. Tech. Rep. PSW-GTR-251. USDA Forest Service, pp. 123-129.",
+      "ecosystem_type": "Valley oak and blue oak woodland",
+      "timing": "Season varied by target species and cultural purpose",
+      "intensity": "Low (due to high frequency); intensity increased as fire exclusion lengthened return intervals",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Fine-scale heterogeneous mosaic; varied spatial and temporal scales linked to subsistence activities",
+      "rotation_years": {"note": "Fire regime dominated by human ignitions; fires were frequent enough to be low intensity (per Purcell and Stephens 2005)"},
+      "ecological_outcome": "Production of acorns, grasses, and cultural resources; maintenance of open woodland structure; promotion of culturally significant foods and materials",
+      "effect_size": null,
+      "notes": "Indigenous burning in California oak woodlands described as a 'keystone process' creating heterogeneity of species and habitats. Fire exclusion disrupted ecological functions. Primarily qualitative synthesis with reference to quantitative fire-scar studies.",
+      "data_quality": "qualitative"
+    },
+    {
+      "id": "greenler_2024",
+      "citation": "Greenler, S.M., Lake, F.K., Tripp, W., McCovey, K., Tripp, A., Hillman, L.G., Dunn, C.J., Prichard, S.J., Hessburg, P.F., Harling, W., Bailey, J.D. (2024) Blending Indigenous and western science: Quantifying cultural burning impacts in Karuk Aboriginal Territory. Ecological Applications 34(4): e2973.",
+      "ecosystem_type": "Mixed conifer forest, oak woodland, riparian, montane meadow (Klamath-Siskiyou bioregion)",
+      "timing": "Seasonal variation tied to cultural resource phenology, fuel receptivity, and spiritual practices; spring and fall primary; early summer occasional; linked to seasonal movement to/from high country",
+      "intensity": "Low to moderate",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": {"estimated_percent_landscape": 15, "study_area_ha": 264399, "implied_annual_burned_ha": 39660},
+      "pattern": "Spatially explicit mosaic tied to topoedaphic gradients; 8 distinct cultural fire regime groups",
+      "rotation_years": {
+        "general_range": [3, 10],
+        "some_areas": [3, 5],
+        "other_areas": [7, 10],
+        "note": "Fire return intervals vary by cultural fire regime group and target resource"
+      },
+      "annual_ignitions": 6972,
+      "ignitions_per_steward_per_year": 6.5,
+      "ecological_outcome": "Landscape-scale pyrodiversity; maintenance of diverse cultural resources; complex fire-vegetation dynamics shaped by biophysical setting, disturbance history, and climate",
+      "effect_size": "93% of pre-colonial fires (before 1750) occurred later in the year per dendrochronology. Large increase in fire return interval between pre-colonial and suppression periods documented in fire-scar data.",
+      "notes": "Most comprehensive quantitative study to date of Indigenous fire regimes in California. Monte Carlo simulation model of cultural ignition location, frequency, and timing across 264,399-ha landscape. Eight cultural fire regime groups developed with Karuk knowledge holders. Estimated ~7000 annual ignitions burning ~15% of 650,000-acre territory annually. Lead author: 'an amount of fire that is pretty hard to even comprehend in the world we live in today.' Published open access.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "marks_block_2021_hazelnut",
+      "citation": "Marks-Block, T., Lake, F.K., Bliege Bird, R., Curran, L.M. (2021) Revitalized Karuk and Yurok cultural burning to enhance California hazelnut for basketweaving in northwestern California, USA. Fire Ecology 17(1): 6.",
+      "ecosystem_type": "Mixed conifer forest understory (Klamath-Siskiyou bioregion)",
+      "timing": "Spring (produces shorter stems with smaller diameters, desired for tight weave); fall and summer also used",
+      "intensity": "Low (understory surface fire)",
+      "patch_size_ha": {"plot_size_m2": 400, "note": "48 monitoring plots of 400 m2 across 2 prescribed and 19 cultural burn sites"},
+      "total_annual_area_burned_ha": null,
+      "pattern": "Targeted understory burns around hazelnut gathering areas",
+      "rotation_years": {"high_frequency": [3, 5], "moderate_frequency": [3, 10], "note": "High-frequency burns (>=3 events 1989-2019) on Yurok Reservation"},
+      "ecological_outcome": "Enhanced California hazelnut (Corylus cornuta var. californica) basketry stem production and shrub density",
+      "effect_size": {
+        "stem_production_1yr_post_burn": "13-fold increase in basketry stems 1 growing season post-burn vs >=3 seasons post-burn (P < 0.0001)",
+        "shrub_density_high_freq": "1.86-fold greater hazelnut shrubs in high-frequency burn plots (>=3 events) vs low-frequency plots (P < 0.0001)",
+        "gathering_rate_cultural_vs_wildfire": "4.9 vs 1.6 stems/min/person at cultural burn vs wildfire sites",
+        "gathering_rate_cultural_vs_excluded": "4.9 vs 0.5 stems/min/person at cultural burn vs fire-excluded sites",
+        "travel_distance": "3.8-fold greater distance to wildfire gathering sites vs cultural burn sites (P < 0.01)"
+      },
+      "notes": "Strong quantitative evidence for human ecosystem engineering. High-frequency cultural fire regimes on Yurok Reservation showed strongest effects on shrub density, attributed to stronger Indigenous land tenure. Statistical methods: negative-binomial GLMM using glmmTMB in R; Type III Wald Chi Square tests. Variables included burn frequency, season, overstory basal area, ungulate browse, aspect.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "marks_block_2019_hazelnut_treatments",
+      "citation": "Marks-Block, T., Lake, F.K., Curran, L.M. (2019) Effects of understory fire management treatments on California Hazelnut, an ecocultural resource of the Karuk and Yurok Indians in the Pacific Northwest. Forest Ecology and Management 450: 117517.",
+      "ecosystem_type": "Mixed conifer forest understory (Pacific Northwest / Klamath)",
+      "timing": "Multiple seasons tested",
+      "intensity": "Low (pile burning, propane torching, broadcast burning treatments)",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Targeted understory treatments",
+      "rotation_years": null,
+      "ecological_outcome": "Enhanced basketry stem production from hazelnut shrubs via fire proxy treatments",
+      "effect_size": {
+        "pile_propane_broadcast_vs_control": "7-10 fold increase in basketry stem production (p < 0.001)",
+        "cutting_vs_control": "4-fold increase in basketry stem production (p = 0.006)"
+      },
+      "notes": "Experimental comparison of fire treatments vs cutting and control. All fire treatments (pile burning, propane torching, broadcast burning) produced significantly more stems than mechanical cutting alone.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "halpern_2022_acorn",
+      "citation": "Halpern, A.A., Sousa, W.P., Lake, F.K., Carlson, T.J., Paddock, W., Tripp, B. (2022) Prescribed fire reduces insect infestation in Karuk and Yurok acorn resource systems. Forest Ecology and Management 505: 119768.",
+      "ecosystem_type": "Tanoak (Notholithocarpus densiflorus) forest / mixed hardwood",
+      "timing": "Early summer (non-traditional timing tested); traditional timing is fall",
+      "intensity": "Low (understory prescribed fire)",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Targeted burns in acorn gathering areas",
+      "rotation_years": {"note": "Traditional practice is annual or near-annual fall burning in gathering areas"},
+      "ecological_outcome": "Reduction of filbertworm (Cydia latiferreana) and filbert weevil (Curculio occidentalis) larval infestation in tanoak acorns",
+      "effect_size": {
+        "infestation_reduction_burn_year": "36.7% reduction in larval infestation rate during burn year with early summer fire",
+        "infestation_reduction_1yr_post": "No significant difference detected one year post-fire",
+        "frugivory_impact": "Vertebrate frugivory reduced density of edible acorns by 39%"
+      },
+      "notes": "Highlights importance of seasonally-specific fire. Non-traditional (early summer) timing produced only short-term infestation reduction, not sustained effect. Suggests traditional fall timing may produce different/better outcomes. Divergent finding: timing matters critically; non-traditional prescribed fire timing may not replicate traditional ecological outcomes.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "connor_2022_elk",
+      "citation": "Connor, T., Tripp, E., Tripp, B., Saxon, B.J., Camarena, J., Donahue, A., Sarna-Wojcicki, D., Macaulay, L., Bean, T., Hanbury-Brown, A., Brashares, J. (2022) Karuk ecological fire management practices promote elk habitat in northern California. Journal of Applied Ecology 59(7): 1874-1883.",
+      "ecosystem_type": "Mixed conifer / montane forest (Klamath National Forest, northern California)",
+      "timing": "Seasonal (linked to Karuk traditional laws, oral traditions, and ceremonies)",
+      "intensity": "Low to moderate",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Spreading broadcast burns conducted repeatedly over multiple years (traditional Karuk pattern); contrasted with isolated fuel-reduction burns",
+      "rotation_years": {"note": "Repeated annual or near-annual broadcast burning most effective; multi-year programs of repeated burns"},
+      "ecological_outcome": "Enhanced Roosevelt elk (Cervus canadensis roosevelti) winter habitat suitability",
+      "effect_size": {
+        "traditional_broadcast_burns": "Significant positive effect on elk habitat suitability",
+        "fuel_reduction_only_burns": "Negative effect on elk habitat suitability",
+        "combined_approach": "Fuel reduction + broadcast burns in subsequent years had largest positive effect"
+      },
+      "notes": "Three-year collaborative research project led by Karuk Tribe Dept. of Natural Resources. Elk were nearly extirpated from Karuk territory by 1870s due to fire suppression, habitat loss, and hunting. Six Roosevelt Elk reintroduced in 1985. Divergent finding: isolated fuel-reduction prescribed burns (not following traditional patterns) had NEGATIVE impact on elk habitat.",
+      "data_quality": "quantitative"
+    },
+    {
+      "id": "anderson_rosenthal_2015",
+      "citation": "Anderson, M.K. & Rosenthal, J. (2015) An Ethnobiological Approach to Reconstructing Indigenous Fire Regimes in the Foothill Chaparral of the Western Sierra Nevada. Journal of Ethnobiology 35(1): 4-36.",
+      "ecosystem_type": "Foothill chaparral (western Sierra Nevada)",
+      "timing": "Multiple seasons; expanded beyond natural lightning season",
+      "intensity": "Low to moderate (intentional surface fires in chaparral stands at various successional stages)",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Mosaic of chaparral stands at different successional stages; selective burning of specific stands",
+      "rotation_years": {"note": "Shortened from natural lightning FRI; specific intervals not reported numerically but described as frequent enough to maintain useful materials"},
+      "ecological_outcome": "Production of 250+ culturally significant plant and animal species from chaparral. Six ecologically-based categories of burning purposes. Enhanced straight stem regrowth for baskets, spears, harpoons, canes.",
+      "effect_size": "Lightning fires alone were insufficient to meet tribal material needs. Burning expanded burn season, shortened FRI, enhanced abundance and density of culturally useful species.",
+      "notes": "Nine ethno-linguistic groups in the foothill region relied on chaparral species. Burning served six ecologically-based cultural purposes. Smoke/char-dependent germination documented for chia, red maids, bluehead gilia, caterpillar Phacelia, coyote tobacco. High village densities required large quantities of chaparral materials.",
+      "data_quality": "qualitative"
+    },
+    {
+      "id": "long_2021_review",
+      "citation": "Long, J.W., Lake, F.K., Goode, R.W. (2021) The importance of Indigenous cultural burning in forested regions of the Pacific West, USA. Forest Ecology and Management 500(3): 119597.",
+      "ecosystem_type": "Dry conifer forests (Pacific West USA including California)",
+      "timing": "Multiple seasons; cultural burning extends beyond natural fire season",
+      "intensity": "Low to moderate severity",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Varied; holistic approach with multiple simultaneous objectives",
+      "rotation_years": {"dry_conifer_historical_MFRI": [5, 35], "majority_low_to_moderate_severity": true},
+      "ecological_outcome": "Maintenance of basket-making plants, first foods (berries, root crops, mushrooms), habitat for food sources, community access",
+      "effect_size": "Fire exclusion after European American colonization caused forest encroachment on grasslands and dangerous fuel accumulation. Few restored fire regimes exist in frequent-fire vegetation types outside managed wildfire areas.",
+      "notes": "Synthesis/review paper within ecosystem services framework. Identified that tribal values align with broader ecological restoration objectives but Indigenous practitioners espouse holistic views beyond narrow fuel reduction. Williams (2005) condensed Lewis's (1973) 70 reasons for burning into 11 categories. Paper influenced California SB 332 and AB 642 legislation.",
+      "data_quality": "qualitative"
+    },
+    {
+      "id": "marks_block_tripp_2021_governance",
+      "citation": "Marks-Block, T. & Tripp, W. (2021) Facilitating Prescribed Fire in Northern California through Indigenous Governance and Interagency Partnerships. Fire 4(3): 37.",
+      "ecosystem_type": "Mixed conifer / multiple (Karuk and Yurok territories)",
+      "timing": null,
+      "intensity": null,
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": null,
+      "rotation_years": null,
+      "ecological_outcome": null,
+      "effect_size": {
+        "leading_constraint": "Losing qualified burners to wildfire response was the leading constraint to conducting prescribed burns (from 75 survey respondents)",
+        "other_barriers": "Risk aversion in agency leadership; lack of personnel to plan and implement burns"
+      },
+      "notes": "Political ecology study based on participant observation (2015-2019) with 75 surveys and 18 interviews. Documents structural barriers to cultural burning expansion. Not a fire ecology study per se, but documents institutional constraints on fire practice. Key finding: decentralized prescribed burn associations facilitate fire; centralized state regulations undermine Indigenous fire governance.",
+      "data_quality": "qualitative"
+    },
+    {
+      "id": "yurok_usgs_partnership",
+      "citation": "USGS & Yurok Tribe (2023-ongoing) Culturally Prescribed Fire research partnership. USGS California Water Science Center. [Ongoing data collection as of 2026]",
+      "ecosystem_type": "Mixed conifer / hardwood forest (Yurok Reservation and ancestral lands)",
+      "timing": "Twice per year (current CFMC burning program)",
+      "intensity": "Low (understory cultural burns)",
+      "patch_size_ha": null,
+      "total_annual_area_burned_ha": null,
+      "pattern": "Targeted cultural burns on reservation and ancestral lands",
+      "rotation_years": null,
+      "ecological_outcome": "Monitoring soil moisture, vegetation health, watershed resilience, plant stress levels",
+      "effect_size": {
+        "forest_composition": "Cultural burning fosters transition to more diverse mixed hardwood ecosystems",
+        "fuel_reduction": "Reduces build-up of underbrush and fuel sources",
+        "water": "Reduces demand on water table, enhancing surface water flow and maintaining soil moisture longer into dry season"
+      },
+      "notes": "Active research partnership using advanced soil moisture sensors and remote sensing technology. Cultural Fire Management Council (CFMC) now conducts burns twice per year with 20+ trained community firefighters. Data collection ongoing; quantitative publications expected. This entry represents preliminary/reported findings rather than peer-reviewed published data.",
+      "data_quality": "inferred"
+    },
+    {
+      "id": "gassaway_2007_yosemite",
+      "citation": "Gassaway, L. (2007) Native American fire patterns in Yosemite Valley: A cross-disciplinary study. Proceedings of the Tall Timbers Fire Ecology Conference 23: 29.",
+      "ecosystem_type": "Mixed conifer forest, oak woodland, meadow (Yosemite Valley)",
+      "timing": "Multiple seasons",
+      "intensity": "Low (surface fires)",
+      "patch_size_ha": {"note": "Spatially small fires"},
+      "total_annual_area_burned_ha": null,
+      "pattern": "Spatially small, low-intensity surface fires in all areas regardless of distance from village, land use, or village size",
+      "rotation_years": {"note": "FRI similar to areas with high lightning ignitions, despite no recorded lightning fires in Yosemite Valley"},
+      "ecological_outcome": "Maintenance of open valley floor; prevention of conifer encroachment into meadows",
+      "effect_size": "Fire return intervals in areas with no historical lightning ignitions and large Native American population were similar to those in locations with high lightning ignitions.",
+      "notes": "Cross-disciplinary study using fire scars, ethnography, and archaeology. Fire patterns appeared independent of climatic fluctuations and dependent on human disturbance patterns. Key finding: Native Americans maintained fire frequencies equivalent to lightning-prone areas even in lightning-free landscapes.",
+      "data_quality": "quantitative"
+    }
+  ],
+  "summary_table": {
+    "description": "Consolidated fire return intervals by ecosystem type from all studies",
+    "ecosystem_fire_parameters": {
+      "grassland": {
+        "fire_return_interval_years": {"median": 3, "range": [1, 3]},
+        "intensity": "Low",
+        "primary_season": "Late summer to fall",
+        "sources": ["stephens_2007_grassland", "anderson_2005_multiple", "lewis_1973"]
+      },
+      "oak_woodland": {
+        "fire_return_interval_years": {"median": 8, "range": [5, 10]},
+        "intensity": "Low to moderate",
+        "primary_season": "Late summer to fall",
+        "sources": ["stephens_2007_oak_woodland", "hankins_2015_oak", "anderson_2005_multiple"]
+      },
+      "mixed_conifer_forest": {
+        "fire_return_interval_years": {"median": 11, "range": [5, 35]},
+        "intensity": "Low to moderate surface fire",
+        "primary_season": "Late summer to fall; extended by cultural burning",
+        "sources": ["stephens_2007_mixed_conifer", "lake_2007", "greenler_2024", "long_2021_review"]
+      },
+      "chaparral_shrubland": {
+        "fire_return_interval_years": {"natural_median": 30, "natural_range": [20, 150], "anthropogenic_near_settlements": [3, 10]},
+        "intensity": "High (natural stand-replacing); Low (anthropogenic maintenance)",
+        "primary_season": "Fall; expanded by cultural burning",
+        "sources": ["stephens_2007_shrubland", "keeley_2002_coastal_chaparral", "anderson_rosenthal_2015"]
+      },
+      "mixed_conifer_understory_klamath": {
+        "fire_return_interval_years": {"cultural_burning": [3, 10], "hazel_specific": [3, 8], "forbs_grasses_oak": [2, 7]},
+        "intensity": "Low",
+        "primary_season": "Early summer and fall; occasional early spring",
+        "sources": ["greenler_2024", "lake_2007", "marks_block_2021_hazelnut"]
+      },
+      "riparian": {
+        "fire_return_interval_years": null,
+        "intensity": "Low",
+        "primary_season": "Fall (most effective for native richness); spring and summer also used",
+        "sources": ["hankins_2013_riparian"]
+      },
+      "coastal_prairie": {
+        "fire_return_interval_years": {"range": [1, 5]},
+        "intensity": "Low",
+        "primary_season": "Fall",
+        "sources": ["lightfoot_parrish_2009", "anderson_2005_multiple"]
+      }
+    }
+  },
+  "key_divergent_findings": [
+    {
+      "finding": "Isolated fuel-reduction prescribed burns (not following traditional Karuk patterns) had NEGATIVE impact on elk habitat suitability, while traditional broadcast burns had positive effects.",
+      "source": "connor_2022_elk",
+      "implication": "Modern prescribed fire that does not replicate traditional spatial/temporal patterns may produce opposite ecological outcomes compared to cultural burning."
+    },
+    {
+      "finding": "Non-traditional early summer prescribed fire reduced acorn infestation only during the burn year, with no effect one year post-fire, suggesting traditional fall timing may be critical.",
+      "source": "halpern_2022_acorn",
+      "implication": "Seasonal timing of burning is not interchangeable; traditional timing knowledge encodes ecologically significant information."
+    },
+    {
+      "finding": "Fall burning DECREASED overall species evenness in riparian vegetation, contrasting with the general expectation that burning always increases biodiversity.",
+      "source": "hankins_2013_riparian",
+      "implication": "Fire effects on biodiversity metrics are complex and season-dependent; native richness may increase while evenness decreases."
+    },
+    {
+      "finding": "Keeley (2002) argued that high-frequency anthropogenic burning in chaparral could cause irreversible type conversion and loss of obligate-seeding shrub species, questioning whether all traditional burning was ecologically beneficial.",
+      "source": "keeley_2002_coastal_chaparral",
+      "implication": "There is legitimate scientific debate about whether anthropogenic fire always maintained biodiversity or sometimes reduced it in specific ecosystems like chaparral."
+    },
+    {
+      "finding": "Spring-burned hazelnut shrubs produced significantly shorter stems than other burn seasons, which is undesirable for some basketry projects but desirable for others requiring tight weave.",
+      "source": "marks_block_2021_hazelnut",
+      "implication": "Traditional practitioners manipulated burn season to produce specific material qualities, not just maximize quantity."
+    }
+  ],
+  "data_gaps": [
+    "Patch size (area burned per individual fire event) is almost never reported quantitatively in the literature. Most studies report fire return intervals but not spatial extent of individual burns.",
+    "Quantitative fire intensity measurements (kW/m fireline intensity) are absent from all ethnographic and most ecological studies. Intensity is described qualitatively as 'low' or 'low to moderate' without instrumental measurement.",
+    "Lewis (1973) and Anderson (2005) are foundational sources but are primarily qualitative/ethnographic. Their specific fire parameters are not easily extracted as quantitative values.",
+    "Coastal prairie fire regimes are poorly quantified compared to other California ecosystems. Most fire frequency data comes from grassland and conifer forest studies.",
+    "Pre-contact annual area burned by individual vegetation type (the breakdown of Stephens et al.'s 1.8M ha total) is not readily accessible from search results; the original paper tables contain this data.",
+    "Montane meadow fire parameters are poorly represented in the literature despite their cultural importance.",
+    "Very few studies provide direct experimental comparisons of traditional vs. modern fire outcomes with proper controls and replication."
+  ]
+}
