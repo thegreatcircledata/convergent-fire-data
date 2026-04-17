@@ -4,7 +4,9 @@
 
 **Convergent Evolution of Fire Management Across Three Continents: Statistical Evidence for Independent Cultural Optimization of Fire Regimes**
 
-**Author:** Elliot Allan
+**Author:** Elliot Allan, [Deep Time Research Institute](https://deeptime-research.org) — elliot@deeptime-research.org — ORCID [0009-0008-8541-0944](https://orcid.org/0009-0008-8541-0944)
+
+> ⚠️ Manuscript status: between submissions. The analysis and data below are stable; the target journal is under review and the README will be updated when a new submission is lodged.
 
 ---
 
@@ -192,12 +194,18 @@ Full license text: https://creativecommons.org/licenses/by/4.0/
 
 If you use this data package, please cite the paper as:
 
-> Allan, E. (2026). Convergent Evolution of Fire Management Across Three Continents: Statistical Evidence for Independent Cultural Optimization of Fire Regimes. [Journal name TBD]. Data package: https://[repository URL TBD]. CC-BY 4.0.
+> Allan, E. (2026). *Convergent Evolution of Fire Management Across Three Continents: Statistical Evidence for Independent Cultural Optimization of Fire Regimes.* Deep Time Research Institute. Data package: https://github.com/thegreatcircledata/convergent-fire-data. CC-BY 4.0. Manuscript status: between submissions.
+
+---
+
+## AI disclosure
+
+Claude (Anthropic) was used as a computational research assistant for code generation, statistical analysis, and manuscript drafting. All analyses were conceived, directed, and verified by the author, who takes full responsibility for the content.
 
 ---
 
 ## Contact
 
-Elliot Allan
-Independent researcher, quantitative archaeology and cross-cultural ecological analysis
-Project repository: `/convergent_fire/` within the megalith site research archive
+Elliot Allan, Deep Time Research Institute — elliot@deeptime-research.org
+
+The corresponding author is affiliated with the Deep Time Research Institute, a registered 501(c)(3) nonprofit research organisation.
